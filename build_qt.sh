@@ -48,31 +48,39 @@ echo "Configuring Qt..."
     -opengl desktop \
     -nomake tests \
     -nomake examples \
-    -skip qtactiveqt \
     -skip qt3d \
-    -skip qtcanvas3d \
+    -skip qtactiveqt \
     -skip qtcharts \
+    -skip qtconnectivity \
     -skip qtdatavis3d \
     -skip qtdoc \
     -skip qtgamepad \
+    -skip qtimageformats \
+    -skip qtlocation \
+    -skip qtlottie \
+    -skip qtmultimedia \
+    -skip qtnetworkauth \
+    -skip qtpurchasing \
+    -skip qtquick3d \
     -skip qtquickcontrols \
+    -skip qtquicktimeline \
     -skip qtremoteobjects \
+    -skip qtscript \
     -skip qtscxml \
+    -skip qtsensors \
     -skip qtserialbus \
     -skip qtserialport \
     -skip qtspeech \
+    -skip qttools \
     -skip qttranslations \
+    -skip qtvirtualkeyboard \
     -skip qtwayland \
     -skip qtwebchannel \
     -skip qtwebengine \
+    -skip qtwebglplugin \
+    -skip qtwebsockets \
     -skip qtwebview \
-    -skip qtlocation \
-    -skip qtlottie \
-    -skip qtnetworkauth \
-    -skip qtpurchasing \
-    -skip qtsensors \
-    -skip qtvirtualkeyboard \
-    -skip qtconnectivity \
+    -skip qtxmlpatterns \
     > $log_file
 
 echo "Building Qt..."
