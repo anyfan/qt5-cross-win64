@@ -81,6 +81,7 @@ echo "Configuring Qt..."
     -skip qtwebsockets \
     -skip qtwebview \
     -skip qtxmlpatterns \
+    -no-dbus \
     > $log_file
 
 echo "Building Qt..."
