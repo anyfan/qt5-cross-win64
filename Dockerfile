@@ -1,12 +1,30 @@
-FROM dockcross/windows-shared-x64-posix:latest
+FROM debian:buster-slim
 
-WORKDIR /usr/src/mxe
+ARG QT_VERSION=5.14.0
 
-RUN make update \
-    make qt5-base qt5-declarative \
-    make yaml-cpp grantlee \
-    make clean-junk
+WORKDIR /build
 
-WORKDIR /work
+RUN apt-get -yqq update \
+ && apt-get -yqq --no-install-recommends install \
+        mingw-w64 \
+        python \
+        cmake \
+        wget \
+        ca-certificates \
+        unzip \
+        xz-utils \
+        build-essential \
+ && apt-get clean \
+ && rm -r /var/lib/apt/lists/*
+
+RUN update-alternatives --set x86_64-w64-mingw32-g++ /usr/bin/x86_64-w64-mingw32-g++-posix \
+ && update-alternatives --set x86_64-w64-mingw32-gcc /usr/bin/x86_64-w64-mingw32-gcc-posix
+
+COPY x86_64-mingw-w64-toolchain.cmake /build/
+COPY build_*.sh /build/
+
+RUN /bin/bash /build/build_qt.sh $QT_VERSION \
+ && /bin/bash /build/build_grantlee.sh \
+ && /bin/bash /build/build_yaml-cpp.sh
 
 CMD ["/bin/bash"]
