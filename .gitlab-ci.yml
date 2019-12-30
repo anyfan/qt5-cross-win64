@@ -11,6 +11,6 @@ before_script:
 build:
     stage: build
     script:
-    -   docker pull $CONTAINER_IMAGE:$CI_COMMIT_REF_NAME || true
+    #-   docker pull $CONTAINER_IMAGE:$CI_COMMIT_REF_NAME || true
     -   docker build --cache-from $CONTAINER_IMAGE:$CI_COMMIT_REF_NAME --tag $CONTAINER_IMAGE:$CI_COMMIT_REF_NAME .
     -   docker push $CONTAINER_IMAGE:$CI_COMMIT_REF_NAME
