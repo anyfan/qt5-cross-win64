@@ -13,6 +13,4 @@ make
 make install
 
 cd ../..
-
 rm -rf yaml-cpp-yaml-cpp-0.6.3
-rm yaml-cpp-0.6.3.tar.gz

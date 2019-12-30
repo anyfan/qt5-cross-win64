@@ -14,4 +14,3 @@ make install
 
 cd ../..
 rm -rf grantlee-master
-rm master.zip
