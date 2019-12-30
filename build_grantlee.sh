@@ -8,7 +8,7 @@ cd grantlee-master
 mkdir build
 cd build
 
-cmake .. -DCMAKE_INSTALL_PREFIX=/opt/win64 -DCMAKE_BUILD_TYPE=Release -DCMAKE_TOOLCHAIN_FILE=/build/x86_64-mingw-w64-toolchain.cmake -DBUILD_TESTS=OFF
+cmake .. -DCMAKE_INSTALL_PREFIX=/opt/win64 -DCMAKE_BUILD_TYPE=Release -DCMAKE_TOOLCHAIN_FILE=/opt/win64/x86_64-mingw-w64-toolchain.cmake -DBUILD_TESTS=OFF
 make
 make install
 

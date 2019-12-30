@@ -20,7 +20,8 @@ RUN apt-get -yqq update \
 RUN update-alternatives --set x86_64-w64-mingw32-g++ /usr/bin/x86_64-w64-mingw32-g++-posix \
  && update-alternatives --set x86_64-w64-mingw32-gcc /usr/bin/x86_64-w64-mingw32-gcc-posix
 
-COPY x86_64-mingw-w64-toolchain.cmake /build/
+COPY x86_64-mingw-w64-toolchain.cmake /opt/win64
+COPY qt.conf /opt/win64
 COPY build_*.sh /build/
 
 RUN /bin/bash /build/build_qt.sh $QT_VERSION \
