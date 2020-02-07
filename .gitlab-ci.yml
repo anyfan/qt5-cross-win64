@@ -20,7 +20,7 @@ build:
   image: docker
   script:
     - echo "Building from $CI_REGISTRY_IMAGE"
-    - docker build -t "${CI_REGISTRY_IMAGE}:${CI_BUILD_REF}"
+    - docker build -t "${CI_REGISTRY_IMAGE}:${CI_BUILD_REF}" .
     - echo "tagging ${CI_REGISTRY_IMAGE}:${CI_BUILD_REF} => ${CI_REGISTRY_IMAGE}:latest"
     - docker tag "${CI_REGISTRY_IMAGE}:${CI_BUILD_REF}" "${CI_REGISTRY_IMAGE}:latest"
     - docker push "${CI_REGISTRY_IMAGE}:latest"
