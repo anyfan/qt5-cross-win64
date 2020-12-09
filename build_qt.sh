@@ -69,7 +69,6 @@ echo "Configuring Qt..."
     -skip qtscxml \
     -skip qtsensors \
     -skip qtserialbus \
-    -skip qtserialport \
     -skip qtspeech \
     -skip qttools \
     -skip qttranslations \

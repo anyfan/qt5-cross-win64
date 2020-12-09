@@ -1,6 +1,6 @@
 FROM debian:buster-slim
 
-ARG QT_VERSION=5.14.0
+ARG QT_VERSION=5.15.2
 
 WORKDIR /build
 
