@@ -46,6 +46,7 @@ echo "Configuring Qt..."
     -xplatform win32-g++ \
     -device-option CROSS_COMPILE=x86_64-w64-mingw32- \
     -opengl desktop \
+    -no-feature-d3d12 \
     -nomake tests \
     -nomake examples \
     -skip qt3d \
